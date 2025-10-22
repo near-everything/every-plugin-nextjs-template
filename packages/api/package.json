@@ -15,18 +15,20 @@
     "build": "tsdown"
   },
   "devDependencies": {
-    "tsdown": "^0.15.5"
+    "tsdown": "^0.15.5",
+    "@every-plugin/template": "workspace:*"
   },
   "peerDependencies": {
     "typescript": "^5"
   },
   "dependencies": {
-    "@orpc/server": "catalog:",
     "@orpc/client": "catalog:",
     "@orpc/openapi": "catalog:",
+    "@orpc/server": "catalog:",
     "@orpc/zod": "catalog:",
-    "next": "catalog:",
     "dotenv": "^17.2.2",
+    "every-plugin": "catalog:",
+    "next": "catalog:",
     "zod": "catalog:"
   }
 }
